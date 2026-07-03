@@ -16,6 +16,7 @@ classifiers = [
     
 ]
 dependencies = [
+    "category-encoders>=2.9.0",
     "ipython",
     "jupyterlab",
     "loguru",
@@ -25,10 +26,12 @@ dependencies = [
     "numpy",
     "pandas",
     "pip",
+    "plotly-express>=0.4.1",
     "pytest",
     "python-dotenv",
     "ruff",
     "scikit-learn",
+    "seaborn>=0.13.2",
     "tqdm",
     "typer",
 ]
