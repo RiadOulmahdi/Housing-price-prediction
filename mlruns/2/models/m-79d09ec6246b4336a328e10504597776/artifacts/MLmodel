@@ -1,0 +1,22 @@
+artifact_path: /Users/riad/Documents/personal_projects/housing_price_prediction/mlruns/2/models/m-79d09ec6246b4336a328e10504597776/artifacts
+flavors:
+  python_function:
+    data: model.ubj
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.xgboost
+    python_version: 3.11.15
+  xgboost:
+    code: null
+    data: model.ubj
+    model_class: xgboost.sklearn.XGBRegressor
+    model_format: ubj
+    xgb_version: 3.2.0
+mlflow_version: 3.14.0
+model_id: m-79d09ec6246b4336a328e10504597776
+model_size_bytes: 1186362
+model_uuid: m-79d09ec6246b4336a328e10504597776
+prompts: null
+run_id: aa8717ac7a014fc0b554a9534e0b97a2
+utc_time_created: '2026-07-08 15:36:40.029343'

@@ -17,15 +17,17 @@ classifiers = [
 ]
 dependencies = [
     "category-encoders>=2.9.0",
+    "great-expectations>=1.18.2",
     "ipython",
     "jupyterlab",
     "loguru",
     "matplotlib",
     "mkdocs",
+    "mlflow>=3.14.0",
     "notebook",
     "numpy",
+    "optuna>=4.9.0",
     "pandas",
-    "pip",
     "plotly-express>=0.4.1",
     "pytest",
     "python-dotenv",
@@ -34,8 +36,9 @@ dependencies = [
     "seaborn>=0.13.2",
     "tqdm",
     "typer",
+    "xgboost>=2.0.0",
 ]
-requires-python = "~=3.11.0"
+requires-python = ">=3.11,<3.12"
 
 
 [tool.ruff]
